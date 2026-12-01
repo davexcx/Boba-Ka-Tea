@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boba Ka Tea - Milk Tea Shop</title>
+  <link rel="stylesheet" href="BB.css" />
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <img src="logo.jpg" alt="Boba Ka Tea logo">
+      <div>
+        <h1>Boba Ka Tea</h1>
+        <p>Your Happiness in Every Sip!</p>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#order">Order Now</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+
+  </nav>
+
+  <section id="home" class="hero">
+    <div class="hero-copy">
+      <h2>Welcome to Boba Ka Tea!</h2>
+      <p><b>Fresh, creamy, and delicious milk tea made just for you.</b></p>
+    </div>
+    <a href="#menu" class="button">Explore Our Menu</a>
+  </section>
+
+  <section id="menu">
+    <h2>Our Milk Tea Menu</h2>
+    <div class="menu-container">
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-classic.jpg" alt="Classic milk tea"></div>
+        <h3>Classic Milk Tea</h3><p>₱80</p>
+        <button onclick="chooseDrink('Classic Milk Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-strawberry.jpg" alt="Strawberry milk tea"></div>
+        <h3>Strawberry Milk Tea</h3><p>₱90</p>
+        <button onclick="chooseDrink('Strawberry Milk Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-dark-chocolate.jpg" alt="Dark chocolate milk tea"></div>
+        <h3>Dark Chocolate Milk Tea</h3><p>₱95</p>
+        <button onclick="chooseDrink('Dark Chocolate Milk Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-matcha.jpg" alt="Matcha milk tea"></div>
+        <h3>Matcha Milk Tea</h3><p>₱100</p>
+        <button onclick="chooseDrink('Matcha Milk Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-okinawa.jpg" alt="Okinawa milk tea"></div>
+        <h3>Okinawa Milk Tea</h3><p>₱96</p>
+        <button onclick="chooseDrink('Okinawa Milk Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-hazelnut.jpg" alt="Hazelnut milk tea"></div>
+        <h3>Hazelnut Milk Tea</h3><p>₱93</p>
+        <button onclick="chooseDrink('Hazelnut Milk Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-caramel.jpg" alt="Caramel milk tea"></div>
+        <h3>Caramel Milk Tea</h3><p>₱91</p>
+        <button onclick="chooseDrink('Caramel Milk Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-taro.jpg" alt="Taro milk tea"></div>
+        <h3>Taro Milk Tea</h3><p>₱92</p>
+        <button onclick="chooseDrink('Taro Milk Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-wintermelon.jpg" alt="Wintermelon milk tea"></div>
+        <h3>Wintermelon Milk Tea</h3><p>₱97</p>
+        <button onclick="chooseDrink('Wintermelon Milk Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-honeydew.jpg" alt="Honeydew milk tea"></div>
+        <h3>Honeydew Milk Tea</h3><p>₱94</p>
+        <button onclick="chooseDrink('Honeydew Milk Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-manggo.jpg" alt="Mango milk tea"></div>
+        <h3>Manggo Milk Tea</h3><p>₱95</p>
+        <button onclick="chooseDrink('Manggo Milk Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-cookies-cream.jpg" alt="Cookies and cream milk tea"></div>
+        <h3>Cookies and Cream Milk Tea</h3><p>
+      ₱95</p>
+        <button onclick="chooseDrink('Cookies and Cream Milk Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-avocado.jpg" alt="Avocado milk tea"></div>
+        <h3>Avocado Milk Tea</h3><p>₱95</p>
+        <button onclick="chooseDrink('Avocado Milk Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-choco-kisses.jpg" alt="Choco kisses milk tea"></div>
+        <h3>Choco Kisses Milk Tea</h3><p>₱89</p>
+        <button onclick="chooseDrink('Choco Kisses Milk Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-chocolate.jpg" alt="Chocolate milk tea"></div>
+        <h3>Chocolate Milk Tea</h3><p>₱90</p>
+        <button onclick="chooseDrink('Chocolate Milk Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-cheese-cake.jpg" alt="Cheese cake milk tea"></div>
+        <h3>Cheese Cake Milk Tea</h3><p>₱95</p>
+        <button onclick="chooseDrink('Cheese Cake Milk Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-mango-fruit.jpg" alt="Mango fruit tea"></div>
+        <h3>Mango Fruit Tea</h3><p>₱100</p>
+        <button onclick="chooseDrink('Mango Fruit Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-blueberry.jpg" alt="Blueberry fruit tea"></div>
+        <h3>Blueberry Fruit Tea</h3><p>₱87</p>
+        <button onclick="chooseDrink('Blueberry Fruit Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-lychee.jpg" alt="Lychee fruit tea"></div>
+        <h3>Lychee Fruit Tea</h3><p>₱92</p>
+        <button onclick="chooseDrink('Lychee Fruit Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-strawberry-fruit.jpg" alt="Strawberry fruit tea"></div>
+        <h3>Strawberry Fruit Tea</h3><p>₱92</p>
+        <button onclick="chooseDrink('Strawberry Fruit Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-kiwi.jpg" alt="Kiwi fruit tea"></div>
+        <h3>Kiwi Fruit Tea</h3><p>
+        ₱90</p>
+        <button onclick="chooseDrink('Kiwi Fruit Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-green-apple.jpg" alt="Green apple fruit tea"></div>
+        <h3>Green Apple Fruit Tea</h3><p>₱95</p>
+        <button onclick="chooseDrink('Green Apple Fruit Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-passion-fruit.jpg" alt="Passion fruit tea"></div>
+        <h3>Passion Fruit Tea</h3><p>₱96</p>
+        <button onclick="chooseDrink('Passion Fruit Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-watermelon.jpg" alt="Watermelon fruit tea"></div>
+        <h3>Watermelon Fruit Tea</h3><p>₱97</p>
+        <button onclick="chooseDrink('Watermelon Fruit Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-lemon.jpg" alt="Lemon fruit tea"></div>
+        <h3>Lemon Fruit Tea</h3><p>₱91</p>
+        <button onclick="chooseDrink('Lemon Fruit Tea')">Choose Drink</button>
+      </div>
+
+      <div class="drink">
+        <div class="drink-icon"><img src="menu-honey-peach.jpg" alt="Honey peach fruit tea"></div>
+        <h3>Honey Peach Fruit Tea</h3><p>₱93</p>
+        <button onclick="chooseDrink('Honey Peach Fruit Tea')">Choose Drink</button>
+      </div>
+
+    </div>
+  </section>
+
+ <section id="order">
+  <h2>Place Your Order</h2>
+
+  <form id="orderForm">
+
+    <label for="customer">Customer Name:</label>
+    <input type="text" id="customer" name="customer" placeholder="Enter your name" required>
+
+    <label for="customerNumber">Customer Number:</label>
+    <input type="tel" id="customerNumber" name="customerNumber" placeholder="Enter your number" required>
+
+    <label for="drink">Milk Tea Flavor:</label>
+    <select id="drink" required>
+      <option value="">Choose a flavor</option>
+      <option>Classic Milk Tea</option>
+      <option>Strawberry Milk Tea</option>
+      <option>Dark Chocolate Milk Tea</option>
+      <option>Matcha Milk Tea</option>
+      <option>Okinawa Milk Tea</option>
+      <option>Hazelnut Milk Tea</option>
+      <option>Caramel Milk Tea</option>
+      <option>Taro Milk Tea</option>
+      <option>Wintermelon Milk Tea</option>
+      <option>Honeydew Milk Tea</option>
+      <option>Manggo Milk Tea</option>
+      <option>Cookies and Cream Milk Tea</option>
+      <option>Avocado Milk Tea</option>
+      <option>Choco Kisses Milk Tea</option>
+      <option>Chocolate Milk Tea</option>
+      <option>Cheese Cake Milk Tea</option>
+      <option>Mango Fruit Tea</option>
+      <option>Blueberry Fruit Tea</option>
+      <option>Lychee Fruit Tea</option>
+      <option>Strawberry Fruit Tea</option>
+      <option>Kiwi Fruit Tea</option>
+      <option>Green Apple Fruit Tea</option>
+      <option>Passion Fruit Tea</option>
+      <option>Watermelon Fruit Tea</option>
+      <option>Lemon Fruit Tea</option>
+      <option>Honey Peach Fruit Tea</option>
+    </select>
+
+    <label for="size">Cup Size:</label>
+    <select id="size">
+      <option value="0">Regular (+P0)</option>
+      <option value="20">Large (+P20)</option>
+      <option value="35">Extra Large (+P35)</option>
+    </select>
+
+    <label for="sugar">Sugar Level:</label>
+    <select id="sugar">
+      <option>0%</option>
+      <option>25%</option>
+      <option selected>50%</option>
+      <option>75%</option>
+      <option>100%</option>
+    </select>
+
+    <label for="ice">Ice Level:</label>
+    <select id="ice">
+      <option>Less Ice</option>
+      <option selected>Regular Ice</option>
+      <option>No Ice</option>
+    </select>
+
+    <label for="quantity">Quantity:</label>
+    <input type="number" id="quantity" min="1" value="1" required>
+
+    <label for="payment">Payment Method:</label>
+    <select id="payment">
+      <option>Cash</option>
+      <option>GCash</option>
+      <option>Maya</option>
+
+    </select>
+
+    <button type="submit" class="order-button">Place Order</button>
+  </form>
+
+  <pre id="receipt" hidden></pre>
+</section>
+    
+  <section id="about">
+    <h2>About Boba Ka Tea</h2>  
+    <p>Boba Ka Tea is a milk tea shop that serves delicious drinks with customizable sweetness and ice levels.</p>  
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:danicacurato539@gmail.com">danicacurato539@gmail.com</a></p>
+    <p>Email: <a href="mailto:ashlynclairenaongrefil@gmail.com">ashlynclairenaongrefil@gmail.com</a></p>
+    <p>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Boba Ka Tea | Made with Milk Tea</p>
+  </footer>
+  <script src="BB.js"></script>
+</body>  
+</html>

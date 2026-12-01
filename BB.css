@@ -1,0 +1,258 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff7f0;
+    color: #4b2e2e;
+}
+
+header {
+    background-color: #6f4037;
+    color: white;
+    text-align: center;
+    padding: 16px 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.brand img {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    margin: 8px 0 0;
+}
+
+nav {
+    background-color: #f2b8a2;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #4b2e2e;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+section {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.22)),
+        url("hero-horizontal.jpg") center 58% / cover no-repeat;
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    margin: 0 0 16px;
+    font-size: clamp(38px, 5vw, 62px);
+}
+
+.hero p {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: clamp(19px, 2.4vw, 34px);
+}
+
+.hero-copy {
+    max-width: 860px;
+    padding: 24px 32px;
+    color: #3f211c;
+    background: rgba(255, 247, 240, 0.94);
+    border: 2px solid rgba(111, 64, 55, 0.45);
+    border-radius: 16px;
+    box-shadow: 0 6px 24px rgba(35, 18, 12, 0.28);
+}
+
+.button {
+    display: inline-block;
+    background: #8b5145;
+    color: #fff;
+    padding: 16px 28px;
+    border-radius: 12px;
+    text-decoration: none;
+    margin-top: 28px;
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+}
+
+#menu h2 {
+    font-size: clamp(32px, 4vw, 48px);
+}
+
+.menu-board {
+    display: none;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.drink {
+    background-color: white;
+    width: 220px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ddc6b9;
+}
+
+.drink-icon {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 10px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #f5e6da;
+}
+
+.drink-icon img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.drink button,
+.order-button {
+    background-color: #8b5145;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.drink button:hover,
+.order-button:hover {
+    background-color: #5b342d;
+}
+
+form {
+    background-color: white;
+    max-width: 450px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 3px 10px #ddc6b9;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    margin-top: 6px;
+    border: 1px solid #c9a99c;
+    border-radius: 6px;
+}
+
+.order-button {
+    width: 100%;
+    margin-top: 22px;
+    font-size: 16px;
+}
+
+#receipt {
+    max-width: 450px;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: white;
+    border: 2px dashed #8b5145;
+    border-radius: 10px;
+    text-align: left;
+    font-family: Arial, sans-serif;
+    overflow-wrap: anywhere;
+}
+
+#receipt h3 {
+    text-align: center;
+}
+
+footer {
+    background-color: #6f4037;
+    color: white;
+    padding: 18px;
+    text-align: center;
+}
+
+@media (max-width: 500px) {
+    header {
+        padding: 12px 8px;
+    }
+
+    .brand img {
+        width: 62px;
+        height: 62px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px 10px;
+        font-size: 16px;
+    }
+
+    .hero {
+        min-height: 380px;
+        background-position: center;
+    }
+
+    section {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .menu-board {
+        border-radius: 0;
+    }
+
+    .hero-copy {
+        padding: 18px 16px;
+    }
+}
